@@ -1,0 +1,19 @@
+{
+  "name": "porchlight",
+  "version": "2.0.0",
+  "private": true,
+  "description": "A neighbor time bank with real accounts, email verification, and trust & safety tools.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^13.2.0",
+    "cookie-parser": "^1.4.6",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "resend": "^3.5.0",
+    "ws": "^8.17.0"
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+data.json
+users.json
+reports.json
+.jwt-secret
+.env
+messages.json
+porchlight.sqlite
+porchlight.sqlite-wal
+porchlight.sqlite-shm
